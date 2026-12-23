@@ -671,7 +671,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .wa-fab {
   position: fixed;
   bottom: 20px;
-  inset-inline-start: 18px;
+  left: 18px;
+  right: auto;
   z-index: 70;
   display: inline-flex;
   align-items: center;
@@ -745,7 +746,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .cta-panel { padding: 38px 22px; border-radius: 26px; }
   .cta-actions .btn { flex: 1 1 100%; }
   .wa-fab span { display: none; }
-  .wa-fab { padding: 15px; inset-inline-start: 14px; bottom: 14px; }
+  .wa-fab { padding: 15px; left: 14px; bottom: 14px; }
   .faq summary { font-size: 15px; padding: 16px 18px; }
   .faq p { padding: 0 18px 18px; }
   .section-head { margin-bottom: 28px; }
