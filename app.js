@@ -150,6 +150,7 @@
       map.scrollWheelZoom.enable();
       activate();
     });
+    map.on("zoomstart movestart", activate);
     mapEl.addEventListener("mouseleave", function () {
       map.scrollWheelZoom.disable();
     });
