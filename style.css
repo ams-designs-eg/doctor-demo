@@ -870,8 +870,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 900px) {
   .place-grid { grid-template-columns: 1fr; }
   .map-card { min-height: 0; aspect-ratio: 4 / 3; }
-  .map-badge { padding: 7px 11px 7px 8px; }
-  .map-badge-txt b { font-size: 13px; }
+  .map-badge { padding: 6px 10px 6px 7px; gap: 8px; border-radius: 13px; }
+  .map-badge-ico { width: 28px; height: 28px; border-radius: 9px; }
+  .map-badge-ico svg { width: 15px; height: 15px; }
+  .map-badge-txt b { font-size: 12.5px; }
+  .map-badge-txt small { font-size: 10px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
