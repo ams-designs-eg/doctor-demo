@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Tajawal:wght@500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
@@ -42,7 +42,7 @@
       <a href="#about">تعريف</a>
       <a href="#services">الخدمات</a>
       <a href="#why">ليه أنا</a>
-      <a href="#hours">المواعيد</a>
+      <a href="#hours">الموقع والمواعيد</a>
       <a href="#faq">أسئلة شائعة</a>
     </nav>
 
@@ -317,34 +317,51 @@
   <section class="section section-soft" id="hours">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="kicker">المواعيد والعنوان</span>
-        <h2>إمتى تلاقي الدكتور</h2>
-        <p>المواعيد ثابتة، والحجز برسالة واتساب واحدة.</p>
+        <span class="kicker">الموقع والمواعيد</span>
+        <h2>إمتى تلاقي الدكتور، وفين</h2>
+        <p>العيادة في مدينة نصر على شارع مصطفى النحاس. الحجز برسالة واتساب واحدة.</p>
       </div>
 
-      <div class="hours-grid">
-        <div class="hours-card reveal">
-          <h3>مواعيد العمل</h3>
+      <div class="place-grid">
+        <div class="map-card reveal">
+          <img class="map-img" src="map.jpg" alt="خريطة توضح موقع العيادة على شارع مصطفى النحاس، مدينة نصر" width="1280" height="720" loading="lazy">
+          <span class="map-veil" aria-hidden="true"></span>
+          <div class="map-badge">
+            <span class="map-badge-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.7 7-11a7 7 0 1 0-14 0c0 5.3 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            </span>
+            <span class="map-badge-txt">
+              <b>عيادة د. ياسين منصور</b>
+              <small>مدينة نصر، القاهرة</small>
+            </span>
+          </div>
+          <span class="map-area">شارع مصطفى النحاس</span>
+          <span class="map-credit">© OpenStreetMap</span>
+        </div>
+
+        <aside class="place-info reveal">
+          <h3>العنوان</h3>
+          <p class="address">12 شارع مصطفى النحاس<br>مدينة نصر، القاهرة<br><span class="address-note">(عنوان تجريبي داخل النموذج)</span></p>
+
+          <h3 class="mt">مواعيد العمل</h3>
           <ul class="hours-list">
             <li><span>السبت – الخميس</span><b>5 م – 10 م</b></li>
             <li><span>الجمعة</span><b class="off">إجازة</b></li>
           </ul>
-          <p class="hours-note">
-            الكشف 200 جنيه. لو محتاج موعد بره المواعيد دي، ابعت على واتساب وهنشوف أقرب وقت.
-          </p>
-        </div>
+          <p class="hours-note">الكشف 200 جنيه. لو محتاج موعد بره المواعيد دي، ابعت على واتساب وهنشوف أقرب وقت.</p>
 
-        <div class="hours-card reveal">
-          <h3>العنوان</h3>
-          <p class="address">12 شارع مصطفى النحاس<br>مدينة نصر، القاهرة<br><span class="address-note">(عنوان تجريبي داخل النموذج)</span></p>
-          <div class="hours-actions">
+          <div class="map-actions">
             <a class="btn btn-wa" data-wa href="https://wa.me/201271317617" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.1-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.6-5.9c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2s.9 2.3 1 2.5c.1.2 1.7 2.7 4.2 3.7 2.1.8 2.5.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.1-.4-.2Z"/></svg>
               احجز على واتساب
             </a>
-            <a class="btn btn-ghost" href="tel:+201271317617">اتصال</a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=30.0551291%2C31.3517736" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.7 7-11a7 7 0 1 0-14 0c0 5.3 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              افتح في جوجل ماب
+            </a>
           </div>
-        </div>
+          <p class="map-note">محتاج وصف للوصول؟ ابعتلنا على واتساب وهنبعتلك اللوكيشن.</p>
+        </aside>
       </div>
     </div>
   </section>
